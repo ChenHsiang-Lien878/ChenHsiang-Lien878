@@ -75,7 +75,7 @@ Microcontroller-based projects involving timers, PWM, UART, ADC, finite state ma
 
 ## 📫 Contact
 
-- Email: your.email@example.com
+- Email: matthewlien878@example.com
 - LinkedIn: [Matthew Lien](https://www.linkedin.com/in/matthew-lien-6246b8401/)
 - GitHub: [Chen-Hsiang Lien](https://github.com/ChenHsiang-Lien878)
 
